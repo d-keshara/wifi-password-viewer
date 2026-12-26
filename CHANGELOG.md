@@ -5,3 +5,4 @@
 - Show or copy one password at a time; copies stay out of clipboard history
 - QR code for joining, built in with no outside library
 - Run as administrator button for locked passwords
+- A single Windows program, built with `build.bat`

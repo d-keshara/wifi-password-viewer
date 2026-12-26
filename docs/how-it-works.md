@@ -3,9 +3,10 @@
 | File | Job |
 |---|---|
 | `Wlan.cs` | Asks the Windows WLAN API for each saved profile as XML, in memory |
-| `Profiles.ps1` | Reads name, security type and password from the XML; builds the QR text |
+| `Profiles.cs` | Reads name, security type and password from the XML; builds the QR text |
 | `QrCode.cs` | QR encoder: byte mode, error correction M, versions 1 to 10 |
-| `WiFiViewer.ps1` | The window |
+| `App.cs` | The window |
+| `build.bat` | Compiles the four files into one exe with the C# compiler in Windows |
 
 **Why the API and not `netsh`:** `netsh` output changes with the Windows language, and exporting profiles writes passwords to disk.
 

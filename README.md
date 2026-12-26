@@ -6,10 +6,10 @@ Forgot the WiFi password your own laptop already knows? This Windows app lists t
 
 ## How to use it
 1. Download the project (**Code > Download ZIP**) and unzip it.
-2. Double-click **`Open WiFi Viewer.bat`**.
-3. Pick a network and press **Show password**.
+2. Double-click **`build.bat`** once. It makes `WiFiPasswordViewer.exe` with the compiler that is already in Windows.
+3. Open **`WiFiPasswordViewer.exe`**, pick a network and press **Show password**.
 
-Needs Windows 10 or 11. Nothing to install.
+Needs 64-bit Windows 10 or 11. Nothing to install. The exe is a single file you can copy anywhere.
 
 ## Limitations
 - Only networks this computer has saved. It cannot find, guess or break a password.

@@ -10,13 +10,13 @@
 Lists the WiFi networks saved on your Windows computer and shows their passwords when you ask.
 
 ## Requirements
-Windows 10 or 11 with a WiFi adapter. It uses Windows PowerShell 5.1, which is already there.
+64-bit Windows 10 or 11 with a WiFi adapter. It uses .NET Framework 4, which is already there.
 
 ## Installation
-None. Unzip the folder anywhere and keep the files together.
+Nothing to install. Unzip the folder and double-click `build.bat` once. It makes `WiFiPasswordViewer.exe`, which works on its own.
 
 ## Quick start
-Double-click `Open WiFi Viewer.bat`. A small PowerShell window sits minimised while the app is open.
+Open `WiFiPasswordViewer.exe`.
 
 ## Reading the results
 | Password column | Meaning |
@@ -43,7 +43,7 @@ Double-click `Open WiFi Viewer.bat`. A small PowerShell window sits minimised wh
 | Problem | Try |
 |---|---|
 | "The WiFi service is not available" or "No WiFi adapter found" | Turn WiFi on, then press Refresh |
-| Windows warns about a downloaded file | Right-click the ZIP, Properties, Unblock, then unzip. Read the scripts first: they are short |
+| Windows warns about a downloaded file or an unknown publisher | The exe is not code-signed. Build it yourself from the code, which is short |
 | Antivirus blocks it | Tools that show saved passwords can be flagged. Read the code and decide; do not turn your antivirus off |
 | No QR code | Work logins have none; very long names and passwords may not fit |
 
@@ -51,7 +51,7 @@ Double-click `Open WiFi Viewer.bat`. A small PowerShell window sits minimised wh
 No internet connection, no log, no file written. Anyone looking at your screen can see a shown password or scan the code.
 
 ## Updating and removing
-Replace the folder to update. Delete the folder to remove; nothing else was added to the computer.
+To update, download again and run `build.bat`. To remove, delete the exe and the folder; nothing else was added to the computer.
 
 ## Support
 Open an issue on the repository. Never paste a real password or network name.
