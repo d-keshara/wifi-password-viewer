@@ -1,0 +1,62 @@
+[
+ {
+  "text": "WIFI:T:WPA;S:x",
+  "mask": 1,
+  "sha256": "b61b551dd939948e255eaacf76d589c176883a31dbdef02669d1f4254c1c171e"
+ },
+ {
+  "text": "WIFI:T:WPA;S:x;",
+  "mask": 2,
+  "sha256": "17857f7742e009401a8647067fec774f5ae86a8df0f058940ed2f10d8903bd0f"
+ },
+ {
+  "text": "WIFI:T:WPA;S:x;P:aB3;aB3;a",
+  "mask": 3,
+  "sha256": "9b9799df3bc2b3f6cf1511e38a23a603ed357d89625d34888d51dc0795c53ca2"
+ },
+ {
+  "text": "WIFI:T:WPA;S:x;P:aB3;aB3;aB3;aB3;aB3;aB3",
+  "mask": 4,
+  "sha256": "fcc20aed9860a6598ac04546f3b9445552461d83f86403fdba2933737d4045d8"
+ },
+ {
+  "text": "WIFI:T:WPA;S:x;P:aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3",
+  "mask": 5,
+  "sha256": "bfe0901785234360cd380a92a5ab9a228e89fd84c90490554f57f1a8f8abd835"
+ },
+ {
+  "text": "WIFI:T:WPA;S:x;P:aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3",
+  "mask": 6,
+  "sha256": "a54523f37567b27d44ddd76cd8d2d9d0a900a9ad51e47dcc1d99324d25a3ec65"
+ },
+ {
+  "text": "WIFI:T:WPA;S:x;P:aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3",
+  "mask": 7,
+  "sha256": "e9d851321728724c9ef48c1ae7beb36e1b48ebc2426acadc73ae84c43ca4e54e"
+ },
+ {
+  "text": "WIFI:T:WPA;S:x;P:aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3",
+  "mask": 0,
+  "sha256": "eb5ac3b211e48a4d7f478b7ee1c308cbbfd22668c77c11af5c50986955b4ddff"
+ },
+ {
+  "text": "WIFI:T:WPA;S:x;P:aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;a",
+  "mask": 1,
+  "sha256": "f8c8f7a3131fcf2ceee278b5c96567ec92ea87fabcb7917fc9544d09bf763146"
+ },
+ {
+  "text": "WIFI:T:WPA;S:x;P:aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3",
+  "mask": 2,
+  "sha256": "83279a32022a371c1fbd0ab2be65f059f9ae0aa4fc2e057e79b93951520251c0"
+ },
+ {
+  "text": "WIFI:T:WPA;S:x;P:aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;aB3;a",
+  "mask": 3,
+  "sha256": "2a08b776da6b6c749e0310e8712747c794b7f602acf70eede9d2f251a3e42c10"
+ },
+ {
+  "text": "WIFI:T:WPA;S:ගෙදර;P:pass word!;;",
+  "mask": 4,
+  "sha256": "9aebbd6f1048602c2f54dcf936465d6a1212eea7aed0b618daf238949021b459"
+ }
+]
